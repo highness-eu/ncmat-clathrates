@@ -24,7 +24,9 @@ NCMAT v5
 # @SPACEGROUP section, since the claimed symmetry was inconsistent with the
 # provided atom positions (which NCrystal 4.4.7 and later will reject).
 #
-#NCRYSTALMATCFG[temp=1K]
+# Ensure manageable load times by increasing the default dspacing cutoff and
+# lowering the luxury level of the VDOS expansion:
+#NCRYSTALMATCFG[temp=1K;dcutoff=0.6;vdoslux=2]
 @ATOMDB
   X1 is O
 @CELL

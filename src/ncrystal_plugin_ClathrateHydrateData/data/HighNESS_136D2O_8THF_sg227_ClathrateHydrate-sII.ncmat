@@ -27,7 +27,9 @@ NCMAT v5
 # NB: This file is identical to HighNESS_136D2O_8THF_ClathrateHydrate-sII.ncmat, and is only kept
 # under this (misleading) name for backwards compatibility.
 #
-#NCRYSTALMATCFG[temp=1K]
+# Ensure manageable load times by increasing the default dspacing cutoff and
+# lowering the luxury level of the VDOS expansion:
+#NCRYSTALMATCFG[temp=1K;dcutoff=0.6;vdoslux=2]
 @ATOMDB
   X1 is O
 @CELL
