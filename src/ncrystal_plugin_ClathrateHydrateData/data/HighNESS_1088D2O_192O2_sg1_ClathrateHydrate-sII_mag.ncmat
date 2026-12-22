@@ -14,8 +14,10 @@ NCMAT v7
 # Remarks: the PDOS was updated in December 2023 by Omar and Marco.
 #
 #
-# Ensure manageable load times by increasing default dspacing cutoff:
-#   NCRYSTALMATCFG[ dcutoff=1.5 ]
+# Default to a low temperature (2K, as in the example notebooks), and ensure
+# manageable load times by increasing the default dspacing cutoff and lowering
+# the luxury level of the VDOS expansion:
+#   NCRYSTALMATCFG[ dcutoff=1.5;temp=2K;vdoslux=2 ]
 #
 @OTHERPHASES
   0.5920333878576338 plugins::MagScat/O2_pdos_deuterated_O2-hydrate_mag.ncmat;coh_elas=0

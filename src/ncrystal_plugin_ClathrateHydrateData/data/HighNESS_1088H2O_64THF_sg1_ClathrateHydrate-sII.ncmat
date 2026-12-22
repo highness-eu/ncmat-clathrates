@@ -20,8 +20,10 @@ NCMAT v7
 # HighNESS project using the NCrystal internal tool NCMATComposer.
 #
 #
-# Ensure manageable load times by increasing default dspacing cutoff:
-#   NCRYSTALMATCFG[ dcutoff=1.5 ]
+# Default to a low temperature (2K, as in the example notebooks), and ensure
+# manageable load times by increasing the default dspacing cutoff and lowering
+# the luxury level of the VDOS expansion:
+#   NCRYSTALMATCFG[ dcutoff=1.5;temp=2K;vdoslux=2 ]
 #
 @ATOMDB
   X1 is H
